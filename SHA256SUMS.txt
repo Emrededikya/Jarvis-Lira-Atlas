@@ -1,0 +1,2 @@
+42b4043b3c31bdecf62305d75f39213f77a3d4e1089ea44a018c2c5c4db2cf5f  Jarvis-One-Eko-2.1.1.exe
+e8bf47d40c5ba68baf8f3e503ee36710da6e8641cb0a670a508cff5b3f0cfbf7  qwen35-2b.gguf
